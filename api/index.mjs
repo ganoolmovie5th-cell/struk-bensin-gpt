@@ -14,7 +14,8 @@ export default async function handler(req,res) {
  const redirect = destination=>{res.statusCode=303;res.setHeader('Location',destination);res.end();};
  const cookie = (value,age)=>res.setHeader('Set-Cookie',`session=${value}; HttpOnly; SameSite=Strict; Path=/; Max-Age=${age}${process.env.VERCEL || process.env.NODE_ENV==='production'?'; Secure':''}`);
  if (req.method==='POST') {
-  const allowedOrigins = new Set([process.env.SITE_URL || 'https://struk-bensin.web.id']);
+  const allowedOrigins = new Set(['https://struk-bensin.web.id', 'https://www.struk-bensin.web.id']);
+  if (process.env.SITE_URL) allowedOrigins.add(process.env.SITE_URL.replace(/\/+$/, ''));
   if (process.env.VERCEL_URL) allowedOrigins.add(`https://${process.env.VERCEL_URL}`);
   if (!process.env.VERCEL && process.env.NODE_ENV!=='production') allowedOrigins.add(`http://localhost:${process.env.PORT || 3000}`);
   if (!allowedOrigins.has(req.headers.origin)) return json(403,{error:'Permintaan ditolak. Muat ulang halaman dari domain resmi.'});

@@ -27,7 +27,7 @@ Buka http://localhost:3000. Username default `administrator`. Password tidak dis
 5. Aktifkan rate limiting Vercel Firewall untuk POST `/api/login` (misalnya 5 percobaan / 15 menit per IP). Limiter aplikasi hanya berlaku per instance, bukan global.
 6. Uji login pada domain produksi dan cetak satu struk percobaan. Jika mengganti environment variables, lakukan redeploy.
 
-Login pada URL deployment Vercel juga didukung melalui `VERCEL_URL`. Alias tambahan perlu dijadikan `SITE_URL` agar pemeriksaan Origin mengizinkannya. Sitemap dan canonical memakai domain utama yang diminta.
+Login dan logout menerima kedua domain resmi HTTPS: `struk-bensin.web.id` dan `www.struk-bensin.web.id`, termasuk jika `SITE_URL` diakhiri garis miring. Domain lain tetap ditolak kecuali dikonfigurasi secara eksplisit. Login pada URL deployment Vercel juga didukung melalui `VERCEL_URL`. Alias tambahan perlu dijadikan `SITE_URL` agar pemeriksaan Origin mengizinkannya. Sitemap dan canonical memakai domain utama yang diminta.
 
 Referensi: [Node.js Functions](https://vercel.com/docs/functions/runtimes/node-js), [konfigurasi proyek](https://vercel.com/docs/project-configuration).
 

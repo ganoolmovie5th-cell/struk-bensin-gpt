@@ -35,6 +35,27 @@ test('private editor, custom 404, SEO and privacy routes',async()=>{
  assert.match((await request('/robots.txt')).output,/Disallow: \/editor/);
  assert.ok(!(await request('/sitemap.xml')).output.includes('/editor'));
 });
+test('production login and logout accept both official domains and reject untrusted origins',async()=>{
+ const saved={VERCEL:process.env.VERCEL,SITE_URL:process.env.SITE_URL};
+ process.env.VERCEL='1';
+ try {
+  for(const configuredOrigin of ['https://struk-bensin.web.id/','https://www.struk-bensin.web.id/']) {
+   process.env.SITE_URL=configuredOrigin;
+   for(const origin of ['https://struk-bensin.web.id','https://www.struk-bensin.web.id']) {
+    const headers={origin,'content-type':'application/json'};
+    const login=await request('/api/login',{method:'POST',headers,body:{username:'administrator',password:'test-only-password'}});
+    assert.equal(login.statusCode,200,origin);
+    assert.match(login.headers['Set-Cookie'],/; Secure/);
+    assert.equal((await request('/api/logout',{method:'POST',headers})).statusCode,200);
+   }
+  }
+  for(const origin of [undefined,'null','http://www.struk-bensin.web.id','https://www.struk-bensin.web.id.evil.invalid','https://evil.invalid']) {
+   for(const path of ['/api/login','/api/logout']) assert.equal((await request(path,{method:'POST',headers:{origin}})).statusCode,403);
+  }
+ } finally {
+  for(const [key,value] of Object.entries(saved))if(value===undefined)delete process.env[key];else process.env[key]=value;
+ }
+});
 test('login protects origin, sets HttpOnly cookie, logout expires it, rate limit works',async()=>{
  const body={username:'administrator',password:'test-only-password'};
  assert.equal((await request('/api/login',{method:'POST',body,headers:{origin:'https://evil.invalid'}})).statusCode,403);
