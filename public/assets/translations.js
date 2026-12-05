@@ -1,0 +1,63 @@
+export const english = {
+ 'CETAK STRUK BBM':'FUEL RECEIPT PRINTING','Struk rapi.':'Neat receipts.','Cetak':'Print','praktis.':'with ease.',
+ 'Lengkapi data transaksi, lihat pratinjau,':'Enter your transaction details, preview the receipt,','lalu cetak sesuai kebutuhan Anda.':'then print when you are ready.',
+ 'Pratinjau langsung':'Live preview','Kertas 58 mm':'58 mm paper','01 / CETAK STRUK':'01 / PRINT RECEIPT',
+ 'SELAMAT DATANG KEMBALI':'WELCOME BACK','Masukkan username dan password administrator.':'Enter your administrator username and password.',
+ 'Masukkan username':'Enter username','Masukkan password':'Enter password','Tampilkan password':'Show password','Sembunyikan password':'Hide password',
+ 'Akses khusus administrator. Sesi berlaku 8 jam.':'Administrator access only. Sessions last 8 hours.',
+ 'Kebijakan privasi':'Privacy policy','Kebijakan Privasi':'Privacy Policy','Keluar':'Log out','Keluar…':'Logging out…',
+ 'EDITOR STRUK':'RECEIPT EDITOR','Buat struk bensin':'Create a fuel receipt',
+ 'Lengkapi data di bawah, lalu periksa struk sebelum mencetak.':'Enter the details below, then review the receipt before printing.',
+ 'Cetak struk':'Print receipt','Data transaksi':'Transaction details','Pulihkan contoh':'Restore sample',
+ 'Periksa data dan nominal sebelum mencetak. Perubahan tidak tersimpan setelah halaman dimuat ulang.':'Check the details and amounts before printing. Changes are not saved when the page reloads.',
+ 'PRATINJAU STRUK':'RECEIPT PREVIEW','● Langsung':'● Live','Ukuran kertas':'Paper size','Ukuran huruf':'Font size',
+ 'Pratinjau struk bensin':'Fuel receipt preview','Skala 100% · Margin 0 · Header/footer nonaktif.':'Scale 100% · Margins 0 · Headers/footers off.',
+ 'Pilih “Simpan sebagai PDF” untuk menyimpan file.':'Choose “Save as PDF” to save a file.',
+ 'Cetak atau simpan PDF':'Print or save PDF','Kembalikan data contoh?':'Restore sample data?',
+ 'Perubahan pada struk saat ini akan dihapus.':'Your current receipt changes will be discarded.','Batal':'Cancel','Pulihkan data':'Restore data',
+ 'Identitas SPBU':'Fuel station details','Kode SPBU':'Station code','Nama SPBU':'Station name','Alamat SPBU':'Station address','No. telepon SPBU':'Station phone number',
+ 'Detail transaksi':'Transaction details','No. transaksi':'Transaction number','Waktu transaksi (WIB)':'Transaction time (WIB / UTC+7)',
+ 'Pulau / pompa':'Island / pump','Jenis BBM':'Fuel type','Volume (liter)':'Volume (litres)','Harga per liter':'Price per litre',
+ 'Harga non subsidi':'Unsubsidised price','Subsidi pemerintah / liter':'Government subsidy / litre','Harga jual':'Selling price','Total & pembayaran':'Totals & payment',
+ 'Tanpa subsidi':'Without subsidy','Subsidi pemerintah (total)':'Government subsidy (total)','Dibayar konsumen':'Consumer payment','No. plat':'Licence plate',
+ 'Hitung total transaksi':'Calculate totals','Total = volume × harga per liter. Nominal tetap bisa diedit.':'Total = volume × price per litre. Amounts can still be edited.',
+ 'Total melebihi batas 999.999.999. Periksa volume dan harga.':'Total exceeds 999,999,999. Check the volume and price.',
+ 'Total dan cash dihitung ulang. Anda tetap bisa mengedit nominal.':'Totals and cash recalculated. You can still edit the amounts.',
+ 'Periksa nominal transaksi.':'Check the transaction amounts.','Menyiapkan cetak…':'Preparing to print…',
+ 'Sesi tidak dapat diperiksa. Coba kembali.':'Unable to verify your session. Please try again.','Dialog cetak telah dibuka.':'The print dialog has opened.',
+ 'Data contoh dikembalikan.':'Sample data restored.','Gagal keluar. Coba lagi.':'Unable to log out. Please try again.',
+ 'Memverifikasi…':'Verifying…','Login gagal. Coba kembali.':'Login failed. Please try again.',
+ 'Koneksi terputus. Periksa jaringan dan coba lagi.':'Connection lost. Check your network and try again.',
+ 'Permintaan ditolak. Muat ulang halaman dari domain resmi.':'Request denied. Reload the page on the official domain.',
+ 'Login belum dikonfigurasi. Administrator perlu mengatur environment variable di server.':'Login is not configured. The administrator must configure the server environment variables.',
+ 'Terlalu banyak percobaan. Coba lagi dalam 15 menit.':'Too many attempts. Please try again in 15 minutes.',
+ 'Server sedang sibuk. Coba kembali nanti.':'The server is busy. Please try again later.',
+ 'Format permintaan tidak didukung.':'Unsupported request format.','Permintaan terlalu besar.':'Request is too large.',
+ 'Data login tidak valid.':'Invalid login data.','Username atau password salah.':'Incorrect username or password.',
+ 'Endpoint tidak ditemukan.':'Endpoint not found.','Failed to fetch':'Connection failed. Please try again.',
+ 'Kembali ke beranda':'Back to home','TRANSPARANSI DATA':'DATA TRANSPARENCY','Diperbarui 5 Desember 2026':'Updated December 5, 2026',
+ 'Login dan cookie':'Login and cookies','Analitik web':'Web analytics','Hosting dan log teknis':'Hosting and technical logs','Keamanan dan kendali Anda':'Security and your control','Pengelola':'Site operator',
+ 'Preferensi tampilan':'Display preferences','Bahasa':'Language','Tema':'Theme','Terang':'Light','Gelap':'Dark',
+ 'Bahasa dan tema disimpan di browser ini. Data struk tidak ikut disimpan.':'Language and theme are saved in this browser. Receipt data is not saved.',
+ 'Informasi SPBU, operator, nomor plat, volume, dan pembayaran yang Anda isi diproses di browser. Aplikasi tidak mengirim atau menyimpan data struk ke database. Data hilang ketika halaman dimuat ulang atau ditutup. File PDF dan hasil cetak yang Anda buat berada dalam kendali Anda.':'Station details, operator, licence plate, volume, and payment information are processed in your browser. The application does not send or save receipt data to a database. Data is lost when the page reloads or closes. You control the PDFs and printed receipts you create.',
+ 'Username dan password dikirim ke server untuk verifikasi. Password tidak dimasukkan ke kode frontend atau log aplikasi. Cookie sesi HttpOnly digunakan untuk mempertahankan login hingga 8 jam. Keluar akan menghapus cookie dari browser tersebut.':'Your username and password are sent to the server for verification. Passwords are not included in frontend code or application logs. An HttpOnly session cookie keeps you logged in for up to 8 hours. Logging out removes the cookie from that browser.',
+ 'Situs ini menggunakan Vercel Web Analytics untuk mengumpulkan data kunjungan halaman secara anonim dan agregat, termasuk URL halaman, waktu kunjungan, dan informasi perangkat dasar. Data ini digunakan untuk memahami penggunaan aplikasi dan meningkatkan performa. Vercel Web Analytics dirancang untuk menjaga privasi dan tidak menggunakan cookie pelacakan atau mengumpulkan informasi identitas pribadi.':'This site uses Vercel Web Analytics to collect anonymous, aggregated page visit data, including page URLs, visit times, and basic device information. This data helps understand usage and improve performance. Vercel Web Analytics is designed for privacy and does not use tracking cookies or collect personally identifiable information.',
+ 'Penyedia hosting dapat memproses alamat IP, waktu akses, URL, dan informasi perangkat dalam log operasional sesuai pengaturan serta kebijakan penyedia.':'The hosting provider may process IP addresses, access times, URLs, and device information in operational logs according to its settings and policies.',
+ 'Gunakan koneksi HTTPS dan perangkat tepercaya. Jangan membagikan akun administrator. Tutup dokumen cetak dan hapus file yang tidak lagi diperlukan dari perangkat bersama.':'Use HTTPS and a trusted device. Do not share your administrator account. Close print documents and remove files you no longer need from shared devices.',
+ 'Situs ini merupakan alat administrasi mandiri, bukan situs resmi Pertamina. Pertanyaan privasi dapat disampaikan kepada administrator yang memberikan akses akun. Gunakan hanya untuk data transaksi yang benar dan berhak Anda kelola.':'This is an independent administration tool, not an official Pertamina website. Direct privacy questions to the administrator who provided your account access. Use it only for accurate transaction data you are authorised to manage.',
+ 'Halaman ini belum terisi.':'This page could not be found.','Alamat mungkin berubah atau halaman tidak tersedia.':'The address may have changed, or the page is unavailable.',
+ 'Login Administrator':'Administrator Login','Editor Struk':'Receipt Editor','404 — Halaman Tidak Ditemukan':'404 — Page Not Found',
+ 'Masuk ke Struk Bensin untuk mengatur detail transaksi dan mencetak struk BBM.':'Log in to Struk Bensin to manage transaction details and print fuel receipts.',
+ 'Edit data SPBU, transaksi, harga BBM, dan pembayaran dengan pratinjau struk thermal 58 mm.':'Edit station details, transactions, fuel prices, and payments with a 58 mm thermal receipt preview.',
+ 'Informasi pengelolaan data transaksi, cookie sesi, serta privasi pengguna Struk Bensin.':'Information about transaction data, session cookies, and user privacy at Struk Bensin.',
+ 'Halaman yang Anda cari tidak tersedia. Kembali ke beranda Struk Bensin.':'The page you requested is unavailable. Return to the Struk Bensin home page.',
+ 'Struk Bensin — editor dan cetak struk BBM':'Struk Bensin — fuel receipt editor and printing'
+};
+export function translate(text, language) {
+ if(language!=='en')return text;
+ if(english[text])return english[text];
+ const paper=/^Siap untuk printer thermal (58|80) mm$/.exec(text);
+ if(paper)return `Ready for ${paper[1]} mm thermal printing`;
+ if(text.endsWith(' | Struk Bensin'))return `${translate(text.slice(0,-15),language)} | Struk Bensin`;
+ return text;
+}
