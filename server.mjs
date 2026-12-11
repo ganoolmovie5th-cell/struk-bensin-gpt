@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import handler from './api/index.mjs';
 const root=resolve('public');
-const types={'.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.png':'image/png','.ico':'image/x-icon','.webmanifest':'application/manifest+json'};
+const types={'.ttf':'font/ttf','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.png':'image/png','.ico':'image/x-icon','.webmanifest':'application/manifest+json'};
 createServer(async(req,res)=>{
  try {
   const path=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
