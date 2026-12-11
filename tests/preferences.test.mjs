@@ -24,3 +24,9 @@ test('all pages provide one preferences toolbar; receipt retains Indonesian lang
  for(const render of [login,editor,privacy,notFound]){const html=render();assert.equal((html.match(/id="theme-toggle"/g)||[]).length,1);assert.ok(html.includes('preferences-init.js'));assert.ok(html.includes('data-language="en"'));}
  assert.ok(editor().includes('id="receipt" lang="id"'));
 });
+
+test('single print action, icon-only theme and five receipt separators',()=>{
+ const html=editor();assert.ok(!html.includes('id="print-top"'));assert.ok(html.includes('id="print" class="primary">Cetak struk</button>'));
+ assert.ok(!html.includes('<span>Terang</span>'));
+ assert.equal((receipt(defaults).match(/class="receipt-divider"/g)||[]).length,5);
+});

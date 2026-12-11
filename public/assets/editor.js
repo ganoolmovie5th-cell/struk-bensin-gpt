@@ -25,7 +25,7 @@ document.querySelector('#paper').addEventListener('change',paperSettings);docume
 async function printReceipt(){
  if(!form.reportValidity())return;
  if(numberKeys.some(key=>!Number.isFinite(Number(form.elements[key].value)))){message.textContent='Periksa nominal transaksi.';return;}
- const buttons=[document.querySelector('#print'),document.querySelector('#print-top')];buttons.forEach(b=>b.disabled=true);message.textContent='Menyiapkan cetak…';
+ const buttons=[document.querySelector('#print')];buttons.forEach(b=>b.disabled=true);message.textContent='Menyiapkan cetak…';
  try {
   const response=await fetch('/api/session');
   if(response.status===401){location.assign('/');return;}
@@ -34,7 +34,7 @@ async function printReceipt(){
  }catch(error){message.textContent=error.message;}
  finally{buttons.forEach(b=>b.disabled=false);}
 }
-document.querySelector('#print').addEventListener('click',printReceipt);document.querySelector('#print-top').addEventListener('click',printReceipt);
+document.querySelector('#print').addEventListener('click',printReceipt);
 const dialog=document.querySelector('#reset-dialog');
 document.querySelector('#reset').addEventListener('click',()=>dialog.showModal());
 document.querySelector('#cancel-reset').addEventListener('click',()=>dialog.close());

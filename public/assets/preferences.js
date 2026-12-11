@@ -39,7 +39,6 @@ function updateThemeControl(){
  const button=document.querySelector('#theme-toggle'),dark=root.dataset.theme==='dark';
  button.setAttribute('aria-pressed',String(dark));
  button.setAttribute('aria-label',root.lang==='en'?'Dark mode':'Mode gelap');
- button.querySelector('span').textContent=translate(dark?'Gelap':'Terang',root.lang);
  document.querySelector('meta[name="theme-color"]').content=dark?'#101c18':'#193c34';
 }
 function save(key,value){try{localStorage.setItem(key,value);}catch{ /* Preferences still work for the current page without storage. */ }}

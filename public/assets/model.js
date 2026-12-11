@@ -22,9 +22,9 @@ export function receipt(data) {
   return `<div class="receipt-logo"><svg role="img" aria-label="Logo Pertamina" viewBox="0 0 48 40"><path d="M17 0h15l8 12H25zM14 16h15L14 39H0zM32 16h15L32 39H17z" fill="currentColor"/></svg><b>PERTAMINA</b></div>
   <div class="receipt-center"><div class="station-code">${d.code}</div>${d.station}<br>${d.address}<br>Telp. ${d.phone}</div>
   <div class="receipt-between"><span>Shift: ${d.shift}</span><span>No. Trans: ${d.transaction}</span></div><div>Waktu: ${escapeHTML(dateText(data.time))}</div>
-  <section>${row('Pulau/Pompa',d.pump)}${row('Operator',d.operator)}${row('Jenis BBM',d.fuel)}${row('Volume',`${Number(data.volume).toFixed(2)} liter`)}</section>
-  <section><div>Informasi Harga BBM (Rp/liter)</div>${row('Harga Non Subsidi',money(data.nonSubsidy))}${row('Subsidi Pemerintah',money(data.subsidy))}${row('Harga Jual',money(data.salePrice))}</section>
-  <section><div>Total Penjualan (Rp)</div>${row('Tanpa Subsidi',money(data.totalNonSubsidy))}${row('Subsidi Pemerintah',money(data.totalSubsidy))}${row('Dibayar Konsumen',money(data.paid))}</section>
-  <section>CASH<div class="cash-total">${money(data.cash)}</div></section><div>No. Plat : ${d.plate}</div>
+  <hr class="receipt-divider"><section>${row('Pulau/Pompa',d.pump)}${row('Operator',d.operator)}${row('Jenis BBM',d.fuel)}${row('Volume',`${Number(data.volume).toFixed(2)} liter`)}</section>
+  <hr class="receipt-divider"><section><div>Informasi Harga BBM (Rp/liter)</div>${row('Harga Non Subsidi',money(data.nonSubsidy))}${row('Subsidi Pemerintah',money(data.subsidy))}${row('Harga Jual',money(data.salePrice))}</section>
+  <hr class="receipt-divider"><section><div>Total Penjualan (Rp)</div>${row('Tanpa Subsidi',money(data.totalNonSubsidy))}${row('Subsidi Pemerintah',money(data.totalSubsidy))}${row('Dibayar Konsumen',money(data.paid))}</section>
+  <hr class="receipt-divider"><section>CASH<div class="cash-total">${money(data.cash)}</div></section><hr class="receipt-divider"><div>No. Plat : ${d.plate}</div>
   <footer class="receipt-center">Anda mendapat subsidi dari<br>Pemerintah sebesar Rp ${money(data.totalSubsidy)}<br>(Perhitungan Subsidi Kuantitatif<br>atau Estimasi). Gunakan BBM<br>Subsidi secara bijak.<br>TERIMA KASIH<br>ATAS KUNJUNGAN<br>KE SPBU KAMI</footer>`;
 }
